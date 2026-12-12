@@ -60,7 +60,8 @@ python Quiz.py
 | Showing answers at the end | Responses saved in a list |
 
 ## Output
-<!-- Paste your screenshot on the line below -->
+<img width="1076" height="1578" alt="WhatsApp Image 2026-12-12 at 9 12 10 PM" src="https://github.com/user-attachments/assets/e3b19008-6f11-4ce7-9b94-7bf4700335c8" />
+
 
 
 ## Team Members
