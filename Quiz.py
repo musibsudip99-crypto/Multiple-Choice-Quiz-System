@@ -40,8 +40,7 @@ while True:
                 print("Incorrect! (0)")
             responses.append(question + "\nYour Answer: " + user_ans + " | Correct Answer: " + quiz[question] + " (Wrong)")
 
-        print("Correct Answer:", quiz[question]
-                print("Correct Answer:", quiz[question])
+        print("Correct Answer:", quiz[question])
 
     max_marks = len(quiz) * 4
     percentage = max(0.0, (marks / max_marks) * 100)
