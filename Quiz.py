@@ -7,7 +7,7 @@ quiz = {
 }
 
 while True:
-    # Requirement 6: Optional negative marking
+    # Requirement: Optional negative marking
     neg_mark = input("\nEnable negative marking (-1 for wrong answers)? (Y/N): ").strip().upper() == "Y"
 
     marks = 0
@@ -18,7 +18,7 @@ while True:
     for question in quiz:
         print("\n" + question)
 
-        # Requirement 3: Validate input without deducting marks for typos
+        # Requirement: Validate input without deducting marks for typos
         while True:
             user_ans = input("Your answer (A/B/C/D): ").strip().upper()
             if user_ans in ("A", "B", "C", "D"):
@@ -41,3 +41,28 @@ while True:
             responses.append(question + "\nYour Answer: " + user_ans + " | Correct Answer: " + quiz[question] + " (Wrong)")
 
         print("Correct Answer:", quiz[question]
+                print("Correct Answer:", quiz[question])
+
+    max_marks = len(quiz) * 4
+    percentage = max(0.0, (marks / max_marks) * 100)
+
+    if percentage >= 80:
+        result = "Excellent!"
+    elif percentage >= 50:
+        result = "Good job!"
+    else:
+        result = "Needs improvement."
+
+    # Final Output
+    print("\n--- QUIZ SUMMARY ---")
+    for item in responses:
+        print(item)
+        print("-" * 40)
+
+    print("Correct:", correct, "| Incorrect:", incorrect)
+    print("Final Score:", marks, "/", max_marks, "| Percentage:", f"{percentage:.2f}", "%")
+    print("Message:", result)
+
+    if input("\nPlay again? (Y/N): ").strip().upper() != "Y":
+        print("Thanks for playing!")
+        break
